@@ -1,0 +1,10 @@
+#pragma once
+#define TASK_SENSOR   "SensorTask"
+#define TASK_AUDIO    "AudioTask"
+#define TASK_DSP      "DSPTask"
+#define TASK_ML       "MLTask"
+#define TASK_MQTT     "MQTTTask"
+#define TASK_HTTP     "HTTPTask"
+#define TASK_OTA      "OTATask"
+#define TASK_MODBUS   "ModbusTask"
+#define TASK_DIAG     "DiagTask"
